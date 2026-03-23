@@ -1,1 +1,1 @@
-Este es el archivo CONFLICTO
+Cambio desde main
